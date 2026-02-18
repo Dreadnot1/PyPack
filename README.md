@@ -8,4 +8,4 @@ __Please note: you’ll need to modify the script to include your own key to use
 
 PyPack will quickly show if any security vendors flagged the address as malicious, and the reports can be saved to a text file.
 
-It's only intended as a beginner’s networking tool, as similar results can be achieved using Wireshark statistics. As a result, this tool will likely never be updated ever again. Life goes on!
+It's only intended as a beginner’s networking tool, as similar results can be achieved using Wireshark statistics. As a result, this tool will likely never be updated ever again.
